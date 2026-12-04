@@ -1,0 +1,4 @@
+test-report*.txt
+inspection-*.txt
+health-report*.txt
+health-check.sh.backup-*
