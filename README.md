@@ -160,5 +160,4 @@ production-validated customer work.
 
 ## License
 
-No open-source license has been added yet. All rights remain with the
-copyright holder unless a license is subsequently published.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full license text.
